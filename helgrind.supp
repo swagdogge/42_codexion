@@ -1,0 +1,6 @@
+{
+   glibc_timedwait_internal_signal
+   Helgrind:Misc
+   ...
+   fun:pthread_cond_timedwait*
+}
